@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>⭐🐱 Kittygirls Pop! 🐾💗</title>
+        <!-- Cute rounded Google Font -->
+<style>
+          
+         :root  {
+            --bg-pink: #fff0f6;
+            --card-white: #ffffff;
+            --hot-pink: #ff7eb3;
+            --soft-pink: #ffc2d1;
+            --purple: #800080;
+            --sky-blue: #87ceeb;
+            --text-dark: #5c3a4d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+            scroll-behavior: smooth;
+        }
+body {
+            background-color: var(--bg-pink);
+            background-image: radial-gradient(#ffc2d1 1.5px, transparent 1.5px);
+            background-size: 25px 25px;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Cute Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 3px solid #ffffff;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 126, 179, 0.3);
+            transition: all 0.25s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 8px 20px rgba(255, 126, 179, 0.5);
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .btn-pink {
+            background: linear-gradient(135deg, #ff7eb3, #ff758c);
+            color: white;
+        }
+
+        .btn-purple {
+            background: linear-gradient(135deg, #800080, #a18cd1);
+            color: white;
+        }
+
+        .btn-sky-blue {
+            background: linear-gradient(135deg, #87ceeb, #8fd3f4);
+            color: #2d4a43;
+        }
+
+        /* Header & Nav */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px dashed var(--soft-pink);
+        }
+
+                /* Navbar Logo Styling */
+        .logo-link {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .site-logo {
+            height: 55px; /* Adjust height to fit your navbar */
+            width: auto;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0 3px 6px rgba(255, 126, 179, 0.35));
+        }
+
+        .site-logo:hover {
+            transform: scale(1.08) rotate(-2deg);
+        }
+
+        /* Hero Banner Logo Styling (Optional) */
+        .hero-logo {
+            max-width: 320px;
+            width: 85%;
+            height: auto;
+            margin-bottom: 15px;
+            filter: drop-shadow(0 6px 15px rgba(255, 126, 179, 0.4));
+            animation: bobbing 3s ease-in-out infinite;
+
+        nav {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 20px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: var(--soft-pink);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #ffe5ec 0%, var(--bg-pink) 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--hot-pink);
+            text-shadow: 2px 2px 0px #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--hot-pink);
+            margin-bottom: 35px;
+        }
+
+        /* Character Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-white);
+            border-radius: 25px;
+            padding: 30px 20px;
+            text-align: center;
+            border: 4px solid var(--soft-pink);
+            box-shadow: 0 10px 20px rgba(255, 182, 193, 0.25);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.2rem;
+            border: 4px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .janie-bg { background: #ffd6e0; }
+        .neko-bg { background: #e2d1f9; }
+        .milky-bg { background: #d8f3dc; }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--bg-pink);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            margin-bottom: 20px;
+            font-size: 0.98rem;
+        }
+
+        /* Cute Interactive Corner */
+        .cute-box {
+            background: white;
+            border-radius: 30px;
+            padding: 40px 20px;
+            text-align: center;
+            border: 4px dashed var(--hot-pink);
+        }
+        
+          /* Falling Colorful Stars Overlay */
+        #star-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 998;
+            overflow: hidden;
+        }
+
+        .falling-star {
+            position: absolute;
+            top: -40px;
+            user-select: none;
+            animation: fallAndTwinkle linear forwards;
+        }
+
+        @keyframes fallAndTwinkle {
+            0% { transform: translateY(0) rotate(0deg) scale(0.8); opacity: 1; }
+            50% { transform: translateY(50vh) rotate(180deg) scale(1.2); opacity: 0.9; }
+            100% { transform: translateY(105vh) rotate(360deg) scale(0.8); opacity: 0; }
+        }
+
+        /* Gliding Kittypets Overlay */
+        #gliding-pets-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+        .gliding-pet {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            pointer-events: auto;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .gliding-pet:hover {
+            transform: scale(1.15);
+        }
+
+        .pet-bubble {
+            background: rgba(255, 255, 255, 0.92);
+            border: 3px solid var(--hot-pink);
+            border-radius: 50%;
+            width: 68px;
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 6px 15px rgba(255, 126, 179, 0.35);
+            animation: bobbing 2.5s ease-in-out infinite;
+        }
+
+        .pet-bubble img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .pet-name-tag {
+            background: var(--hot-pink);
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-top: -8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Gliding Paths */
+        .glide-jichi {
+            top: 18%;
+            animation: glideRight 18s linear infinite;
+        }
+
+        .glide-nana {
+            top: 48%;
+            animation: glideLeft 22s linear infinite;
+        }
+
+        .glide-mimi {
+            top: 76%;
+            animation: glideRight 20s linear infinite 4s;
+        }
+
+        @keyframes glideRight {
+            0% { left: -100px; }
+            100% { left: 105vw; }
+        }
+
+        @keyframes glideLeft {
+            0% { right: -100px; }
+            100% { right: 105vw; }
+        }
+
+        @keyframes bobbing {
+            0%, 100% { transform: translateY(0px) rotate(-4deg); }
+            50% { transform: translateY(-14px) rotate(4deg); }
+        }
+        .cute-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        #status-message {
+            margin-top: 25px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--hot-pink);
+            min-height: 35px;
+        }
+
+        /* Floating Hearts Animation */
+        .floating-emoji {
+            position: fixed;
+            font-size: 2rem;
+            pointer-events: none;
+            animation: floatUp 2s ease-out forwards;
+            z-index: 999;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-150px) scale(1.5); opacity: 0; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            background: white;
+            border-top: 3px dashed var(--soft-pink);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <a href="#" class="logo-link">
+            <!-- YOUR EXACT FILE NAME -->
+            <img src="Kittygirls Pop!.png" alt="Kittygirls Pop!" class="site-logo">
+        </a>
+        
+ <!-- Gliding Kittypets Floating Across Screen -->
+    <div id="gliding-pets-layer">
+        <!-- Jichi -->
+        <div class="gliding-pet glide-jichi" onclick="interact('Jichi', 'twirls in mid-air and drops a tiny star! 🎀✨')">
+            <div class="pet-bubble">
+                <img src="Kittypet Jichi.png" alt="Jichi">
+            </div>
+            <span class="pet-name-tag">Jichi</span>
+        </div>
+
+        <!-- Nana -->
+        <div class="gliding-pet glide-nana" onclick="interact('Nana', 'floats down with a sweet peach balloon! 🍑🎈')">
+            <div class="pet-bubble" style="border-color: #c792ea;">
+                <img src="Kittypet Nana.png" alt="Nana">
+            </div>
+            <span class="pet-name-tag" style="background: #a18cd1;">Nana</span>
+        </div>
+
+        <!-- Mimi -->
+        <div class="gliding-pet glide-mimi" onclick="interact('Mimi', 'zooms past on a fluffy cloud and purrs! ☁️🐾')">
+            <div class="pet-bubble" style="border-color: #84fab0;">
+                <img src="Kittypet Mimi.png" alt="Mimi">
+            </div>
+            <span class="pet-name-tag" style="background: #48cae4;">Mimi</span>
+        </div>
+    </div>
+
+           <nav>
+            <a href="#girls">Kittygirls</a>
+            <a href="#kittypets">Kittypets</a>
+            <a href="#cute-corner">Cute Corner</a>
+            <button class="btn btn-lavender" style="padding: 6px 14px; font-size: 0.85rem;" onclick="toggleStars()">🌟 Stars</button>
+            <button class="btn btn-mint" style="padding: 6px 14px; font-size: 0.85rem;" onclick="togglePets()">🪽 Gliding Pets</button>
+        </nav>
+    </header>
+<header>
+        <div class="logo">🐾 Kittygirls Pop! ✨</div>
+        <nav>
+            <a href="#girls">The Girls</a>
+            <a href="#cute-corner">Cute Corner</a>
+            <button class="btn btn-pink" style="padding: 8px 16px; font-size: 0.9rem;" onclick="spawnHearts(event)">💖 Send Love</button>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Welcome to Kittygirls' World! 🎀</h1>
+        <p>Join <strong>Janie, Neko & Milky</strong> in their cozy pastel paradise filled with purrs, treats, ribbons, and endless cuteness!</p>
+        <div class="hero-buttons">
+            <a href="#girls" class="btn btn-pink">🐱 Meet the Kittygirls</a>
+            <a href="#cute-corner" class="btn btn-lavender">🍓 Play in Cute Corner</a>
+        </div>
+    </div>
+
+<header>
+        <a href="#" class="logo-link">
+            <!-- PUT YOUR KITTYGIRLS POP LOGO IMAGE HERE -->
+            <img src="Kittygirls Pop!.png" alt="Kittygirls Pop Logo" class="site-logo">
+        </a>
+        <nav>
+            <a href="#girls">Kittygirls</a>
+            <a href="#kittypets">Kittypets</a>
+            <a href="#cute-corner">Cute Corner</a>
+            <button class="btn btn-purple" style="padding: 6px 14px; font-size: 0.85rem;" onclick="toggleStars()">🌟 Stars</button>
+            <button class="btn btn-sky-blue" style="padding: 6px 14px; font-size: 0.85rem;" onclick="togglePets()">🪽 Gliding Pets</button>
+        </nav>
+    </header>
+
+<section id="girls">
+        <h2>✨ Meet Janie, Neko & Milky ✨</h2>
+        <div class="grid">
+            <!-- JANIE -->
+            <div class="card">
+                <div class="portrait-frame">
+                    <!-- PUT JANIE'S IMAGE HERE -->
+                    <img src="Janie Kittygirl.png" alt="Janie">
+                </div>
+                <h3>Janie</h3>
+                <span class="tag">🌸 Kawaii Cute StarrToon Kitty 🎀</span>
+                <p>Sweet, bubbly, and loves pink ribbons! Janie loves cute things and watching StarrToons.</p>
+                <button class="btn btn-purple" onclick="interact('Janie', 'Gives you a kawaii cute hug! 🌸🎀💕')">Headpat Janie</button>
+            </div>
+
+            <!-- NEKO -->
+            <div class="card">
+                <div class="portrait-frame">
+                    <!-- PUT NEKO'S IMAGE HERE -->
+                    <img src="Neko Kittygirl.png" alt="Neko">
+                </div>
+                <h3>Neko</h3>
+                <span class="tag">🧁 Cafe Kitty maid 🍰</span>
+                <p>She makes sweets and candies on Cafe, she bakes cakes, cupcakes & more!</p>
+                <button class="btn btn-pink" onclick="interact('Neko', 'Makes a cupcakes for you! 🧁💜')">Headpat Neko</button>
+            </div>
+
+            <!-- MILKY -->
+            <div class="card">
+                <div class="portrait-frame">
+                    <!-- PUT MILKY'S IMAGE HERE -->
+                    <img src="Milky Kittygirl.png" alt="Milky">
+                </div>
+                <h3>Milky</h3>
+                <span class="tag">👗 Amazing Fashionist 🧵</span>
+                <p>Kind Kittygirl who sews clothes for everyone! Milky always brings smiles to everyone around.</p>
+                <button class="btn btn-sky-blue" onclick="interact('Milky', 'Smiles happily and gives you a skirt or dress for you! 👗✨')">Headpat Milky</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="cute-corner">
+        <div class="cute-box">
+            <h2>🌸 Interactive Cute Corner 🌸</h2>
+            <p>Click the buttons below to spoil Janie, Neko & Milky with cute things!</p>
+            
+            <div class="cute-buttons">
+                <button class="btn btn-pink" onclick="giveTreat('🍣 Sushi Snacks')">🍣 Give Sushi Treats</button>
+                <button class="btn btn-lavender" onclick="giveTreat('🧶 Yarn Ball')">🧶 Toss Yarn Ball</button>
+                <button class="btn btn-mint" onclick="giveTreat('🥛 Warm Milk')">🥛 Pour Warm Milk</button>
+
+
+
+
